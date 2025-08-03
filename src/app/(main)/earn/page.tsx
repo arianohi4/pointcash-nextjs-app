@@ -27,7 +27,7 @@ export default function EarnPage() {
       <section>
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-2xl font-bold tracking-tight flex items-center gap-2">
-            <Flame className="text-accent" />
+            <Flame className="text-primary" />
             Featured Offers
           </h2>
           <Button variant="ghost">
