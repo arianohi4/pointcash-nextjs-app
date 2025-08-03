@@ -38,7 +38,7 @@ const RewardCard = ({ reward }: { reward: Reward }) => (
 const renderRewards = (category: string) => {
   const filteredRewards = category === 'All' ? rewards : rewards.filter(r => r.category === category);
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4">
+    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-4">
       {filteredRewards.map((reward) => (
         <RewardCard key={reward.id} reward={reward} />
       ))}
@@ -60,7 +60,7 @@ export default function CashoutPage() {
 
       <Tabs defaultValue="All" className="w-full">
         <div className="flex justify-center mb-6">
-            <TabsList className="grid grid-cols-3 sm:grid-cols-5">
+            <TabsList className="grid w-full grid-cols-3 sm:grid-cols-5 max-w-lg mx-auto">
                 {categories.map(cat => (
                     <TabsTrigger key={cat} value={cat}>{cat}</TabsTrigger>
                 ))}

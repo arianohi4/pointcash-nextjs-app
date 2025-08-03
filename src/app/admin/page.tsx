@@ -92,8 +92,8 @@ export default function AdminDashboard() {
         </Card>
       </div>
 
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-7">
-        <Card className="col-span-4">
+      <div className="grid gap-4 grid-cols-1 lg:grid-cols-7">
+        <Card className="col-span-1 lg:col-span-4">
           <CardHeader>
             <CardTitle>Revenue Summary</CardTitle>
             <CardDescription>Monthly revenue overview.</CardDescription>
@@ -111,7 +111,7 @@ export default function AdminDashboard() {
             </ResponsiveContainer>
           </CardContent>
         </Card>
-         <Card className="col-span-3">
+         <Card className="col-span-1 lg:col-span-3">
           <CardHeader>
             <CardTitle>Users Summary</CardTitle>
              <CardDescription>New user registrations per month.</CardDescription>

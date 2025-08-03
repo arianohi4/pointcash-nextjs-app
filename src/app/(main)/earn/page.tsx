@@ -66,7 +66,7 @@ export default function EarnPage() {
 
       <section>
         <h2 className="text-2xl font-bold tracking-tight mb-4">Offer Walls & Surveys</h2>
-         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
            {offerWalls.map((wall) => (
              <Card key={wall.id} className="flex flex-col items-center justify-center p-6 text-center hover:bg-card/80 transition-colors">
                 <Image src={wall.logoUrl} alt={`${wall.name} logo`} width={64} height={64} data-ai-hint={wall.dataAiHint} className="rounded-lg mb-4"/>

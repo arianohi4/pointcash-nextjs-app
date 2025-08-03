@@ -19,7 +19,7 @@ import {
 } from "@/components/ui/table";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { cashoutHistory, mockUser, offerHistory } from "@/lib/data";
-import { Edit, Gift, History, Wallet } from "lucide-react";
+import { Edit, Gift, Wallet } from "lucide-react";
 
 export default function ProfilePage() {
   const xpForNextLevel = 15000;
@@ -29,7 +29,7 @@ export default function ProfilePage() {
   return (
     <div className="container mx-auto p-4 sm:p-6 lg:p-8 space-y-8">
       <Card>
-        <CardHeader className="flex flex-row items-center justify-between">
+        <CardHeader className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-4">
             <Avatar className="h-20 w-20 border-4 border-primary/20">
               <AvatarImage src={mockUser.avatar} alt={mockUser.name} />
@@ -43,7 +43,7 @@ export default function ProfilePage() {
               </div>
             </div>
           </div>
-          <Button variant="outline">
+          <Button variant="outline" className="w-full sm:w-auto">
             <Edit className="mr-2 h-4 w-4" />
             Edit Profile
           </Button>
@@ -61,7 +61,7 @@ export default function ProfilePage() {
       </Card>
 
       <Tabs defaultValue="offers" className="w-full">
-        <TabsList className="grid w-full grid-cols-2">
+        <TabsList className="grid w-full grid-cols-2 max-w-md mx-auto">
           <TabsTrigger value="offers">
             <Gift className="mr-2 h-4 w-4" />
             Offer History
@@ -79,7 +79,7 @@ export default function ProfilePage() {
                 A log of all offers and surveys you've attempted.
               </CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="overflow-x-auto">
               <Table>
                 <TableHeader>
                   <TableRow>
@@ -92,9 +92,9 @@ export default function ProfilePage() {
                 <TableBody>
                   {offerHistory.map((item) => (
                     <TableRow key={item.id}>
-                      <TableCell className="font-medium">{item.item}</TableCell>
-                      <TableCell className="text-right font-medium text-primary">+{item.points.toLocaleString()}</TableCell>
-                      <TableCell>{item.date}</TableCell>
+                      <TableCell className="font-medium whitespace-nowrap">{item.item}</TableCell>
+                      <TableCell className="text-right font-medium text-primary whitespace-nowrap">+{item.points.toLocaleString()}</TableCell>
+                      <TableCell className="whitespace-nowrap">{item.date}</TableCell>
                       <TableCell>
                         <Badge
                           variant={
@@ -124,7 +124,7 @@ export default function ProfilePage() {
                 Your record of all reward redemptions.
               </CardDescription>
             </CardHeader>
-            <CardContent>
+            <CardContent className="overflow-x-auto">
               <Table>
                 <TableHeader>
                   <TableRow>
@@ -137,9 +137,9 @@ export default function ProfilePage() {
                 <TableBody>
                   {cashoutHistory.map((item) => (
                     <TableRow key={item.id}>
-                      <TableCell className="font-medium">{item.item}</TableCell>
-                      <TableCell className="text-right font-medium text-destructive">-{item.points.toLocaleString()}</TableCell>
-                      <TableCell>{item.date}</TableCell>
+                      <TableCell className="font-medium whitespace-nowrap">{item.item}</TableCell>
+                      <TableCell className="text-right font-medium text-destructive whitespace-nowrap">-{item.points.toLocaleString()}</TableCell>
+                      <TableCell className="whitespace-nowrap">{item.date}</TableCell>
                       <TableCell>
                          <Badge
                           variant={
