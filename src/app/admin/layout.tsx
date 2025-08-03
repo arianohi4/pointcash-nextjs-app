@@ -30,7 +30,6 @@ export default function AdminLayout({
            <SidebarTrigger className="shrink-0 md:hidden" asChild>
               <Button variant="outline" size="icon">
                 <Menu className="h-5 w-5" />
-                <span className="sr-only">Toggle navigation menu</span>
               </Button>
             </SidebarTrigger>
           <div className="w-full flex-1">

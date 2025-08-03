@@ -46,9 +46,9 @@ export default function EarnPage() {
                   data-ai-hint={offer.dataAiHint}
                   className="w-full h-40 object-cover"
                 />
+                 <CardTitle className="text-base font-semibold p-4 pb-0 line-clamp-2">{offer.title}</CardTitle>
               </CardHeader>
-              <CardContent className="p-4 flex-grow">
-                <CardTitle className="text-base font-semibold mb-2 line-clamp-2">{offer.title}</CardTitle>
+              <CardContent className="p-4 pt-2 flex-grow">
                 <div className="flex items-center justify-between text-sm text-muted-foreground">
                     <span>{offer.category} - {offer.device}</span>
                 </div>

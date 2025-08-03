@@ -1,7 +1,7 @@
 import MainNav from '@/components/main-nav';
 import { UserMenu } from '@/components/user-menu';
 import { Button } from '@/components/ui/button';
-import { SidebarInset, SidebarTrigger } from '@/components/ui/sidebar';
+import { SidebarTrigger } from '@/components/ui/sidebar';
 import { Menu } from 'lucide-react';
 
 export default function MainLayout({
@@ -15,9 +15,8 @@ export default function MainLayout({
       <div className="flex flex-col sm:gap-4 sm:py-4 sm:pl-14">
         <header className="sticky top-0 z-30 flex h-14 items-center gap-4 border-b bg-background px-4 sm:static sm:h-auto sm:border-0 sm:bg-transparent sm:px-6">
           <SidebarTrigger className="sm:hidden" asChild>
-             <Button size="icon" variant="outline">
+            <Button size="icon" variant="outline">
               <Menu className="h-5 w-5" />
-              <span className="sr-only">Toggle Menu</span>
             </Button>
           </SidebarTrigger>
           <div className="ml-auto flex items-center gap-2">
