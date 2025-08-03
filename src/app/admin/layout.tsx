@@ -1,4 +1,4 @@
-import MainNav from '@/components/main-nav';
+import { AdminNav } from '@/components/admin-nav';
 import { UserMenu } from '@/components/user-menu';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { Menu } from 'lucide-react';
@@ -41,24 +41,3 @@ export default function AdminLayout({
     </div>
   );
 }
-
-// Re-using MainNav for simplicity. In a real app, this would be a dedicated AdminNav.
-const AdminNav = () => (
-  <nav className="grid items-start px-2 text-sm font-medium lg:px-4">
-    <Link href="/admin" className="flex items-center gap-3 rounded-lg bg-muted px-3 py-2 text-primary transition-all hover:text-primary">
-      Dashboard
-    </Link>
-    <Link href="/admin/users" className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary">
-      Users
-    </Link>
-    <Link href="/admin/offers" className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary">
-      Offers
-    </Link>
-    <Link href="/admin/rewards" className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary">
-      Rewards
-    </Link>
-     <Link href="/admin/settings" className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:text-primary">
-      Settings
-    </Link>
-  </nav>
-);

@@ -3,15 +3,9 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import {
-  BarChart2,
-  Cpu,
   Gift,
   LayoutGrid,
-  Shield,
   User,
-  Users,
-  Wallet,
-  Settings,
 } from 'lucide-react';
 import {
   Sidebar,
@@ -21,9 +15,6 @@ import {
   SidebarMenuItem,
   SidebarMenuButton,
   SidebarFooter,
-  SidebarGroup,
-  SidebarGroupLabel,
-  SidebarSeparator,
 } from '@/components/ui/sidebar';
 import { Button } from '@/components/ui/button';
 import { Avatar, AvatarFallback, AvatarImage } from './ui/avatar';
@@ -37,14 +28,6 @@ const MainNav = () => {
     { href: '/earn', icon: LayoutGrid, label: 'Earn' },
     { href: '/cashout', icon: Gift, label: 'Cashout' },
     { href: '/profile', icon: User, label: 'Profile' },
-  ];
-
-  const adminNavItems = [
-    { href: '/admin', icon: BarChart2, label: 'Dashboard' },
-    { href: '/admin/users', icon: Users, label: 'Users' },
-    { href: '/admin/offers', icon: Cpu, label: 'Offers' },
-    { href: '/admin/rewards', icon: Wallet, label: 'Rewards' },
-    { href: '/admin/settings', icon: Settings, label: 'Settings' },
   ];
 
   return (
@@ -72,23 +55,6 @@ const MainNav = () => {
               </Link>
             </SidebarMenuItem>
           ))}
-          <SidebarSeparator className="my-4" />
-          <SidebarGroup>
-            <SidebarGroupLabel>Admin</SidebarGroupLabel>
-            {adminNavItems.map((item) => (
-              <SidebarMenuItem key={item.href}>
-                <Link href={item.href} passHref>
-                  <SidebarMenuButton
-                    isActive={pathname === item.href}
-                    tooltip={item.label}
-                  >
-                    <item.icon />
-                    <span>{item.label}</span>
-                  </SidebarMenuButton>
-                </Link>
-              </SidebarMenuItem>
-            ))}
-          </SidebarGroup>
         </SidebarMenu>
       </SidebarContent>
       <SidebarFooter>
