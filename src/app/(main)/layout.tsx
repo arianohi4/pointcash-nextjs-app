@@ -1,6 +1,5 @@
 import MainNav from '@/components/main-nav';
 import { UserMenu } from '@/components/user-menu';
-import { Button } from '@/components/ui/button';
 import { SidebarTrigger } from '@/components/ui/sidebar';
 import { Menu } from 'lucide-react';
 
