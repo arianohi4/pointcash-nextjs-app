@@ -38,7 +38,7 @@ export default function ProfilePage() {
             <div>
               <CardTitle className="text-2xl">{mockUser.name}</CardTitle>
               <CardDescription>Joined on {new Date(mockUser.joinDate).toLocaleDateString()}</CardDescription>
-              <div className="mt-2 text-2xl font-bold text-primary">
+              <div className="mt-2 text-2xl font-bold text-accent">
                 {mockUser.points.toLocaleString()} PC
               </div>
             </div>
@@ -104,7 +104,7 @@ export default function ProfilePage() {
                               ? 'secondary'
                               : 'destructive'
                           }
-                          className="bg-green-500/20 text-green-700 border-green-500/30 hover:bg-green-500/30"
+                          className={item.status === 'Completed' ? 'bg-green-500/20 text-green-700 border-green-500/30 hover:bg-green-500/30' : ''}
                         >
                           {item.status}
                         </Badge>
@@ -149,7 +149,7 @@ export default function ProfilePage() {
                               ? 'secondary'
                               : 'destructive'
                           }
-                           className={item.status === 'Completed' ? 'bg-green-500/20 text-green-700 border-green-500/30 hover:bg-green-500/30' : item.status === 'Rejected' ? 'bg-red-500/20 text-red-700 border-red-500/30 hover:bg-red-500/30' : ''}
+                           className={item.status === 'Completed' ? 'bg-green-500/20 text-green-700 border-green-500/30 hover:bg-green-500/30' : item.status === 'Rejected' ? 'bg-red-500/20 text-red-700 border-red-500/30 hover:bg-red-500/30' : 'bg-yellow-500/20 text-yellow-700 border-yellow-500/30 hover:bg-yellow-500/30'}
                         >
                           {item.status}
                         </Badge>

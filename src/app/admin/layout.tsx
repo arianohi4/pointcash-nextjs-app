@@ -10,12 +10,12 @@ export default function AdminLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="grid min-h-screen w-full md:grid-cols-[220px_1fr] lg:grid-cols-[280px_1fr]">
-      <div className="hidden border-r bg-muted/40 md:block">
+    <div className="grid min-h-screen w-full md:grid-cols-[220px_1fr] lg:grid-cols-[280px_1fr] bg-secondary text-foreground">
+      <div className="hidden border-r bg-background md:block">
         <div className="flex h-full max-h-screen flex-col gap-2">
           <div className="flex h-14 items-center border-b px-4 lg:h-[60px] lg:px-6">
-            <Link href="/" className="flex items-center gap-2 font-semibold">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" className="h-6 w-6 text-primary"><rect width="256" height="256" fill="none"/><path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm-4.13,156.49a12,12,0,1,1,16.26-19l32.22-32.21a12,12,0,0,1,17,17l-32.22,32.22a12,12,0,0,1-19,0L91.87,132.22a12,12,0,1,1,17-17l15,15,36.1-36.11a12,12,0,1,1,17,17l-44.6,44.6a12,12,0,0,1-17,0l-24.1-24.1Z" fill="currentColor"/></svg>
+            <Link href="/" className="flex items-center gap-2 font-semibold text-primary">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" className="h-6 w-6"><rect width="256" height="256" fill="none"/><path d="M128,24a104,104,0,1,0,104,104A104.11,104.11,0,0,0,128,24Zm-4.13,156.49a12,12,0,1,1,16.26-19l32.22-32.21a12,12,0,0,1,17,17l-32.22,32.22a12,12,0,0,1-19,0L91.87,132.22a12,12,0,1,1,17-17l15,15,36.1-36.11a12,12,0,1,1,17,17l-44.6,44.6a12,12,0,0,1-17,0l-24.1-24.1Z" fill="currentColor"/></svg>
               <span className="">PointCash Admin</span>
             </Link>
           </div>
@@ -25,7 +25,7 @@ export default function AdminLayout({
         </div>
       </div>
       <div className="flex flex-col">
-        <header className="flex h-14 items-center gap-4 border-b bg-muted/40 px-4 lg:h-[60px] lg:px-6">
+        <header className="flex h-14 items-center gap-4 border-b bg-background px-4 lg:h-[60px] lg:px-6">
            <SidebarTrigger className="shrink-0 md:hidden">
               <Menu className="h-5 w-5" />
             </SidebarTrigger>
@@ -34,7 +34,7 @@ export default function AdminLayout({
           </div>
           <UserMenu />
         </header>
-        <main className="flex flex-1 flex-col gap-4 p-4 lg:gap-6 lg:p-6 bg-background">
+        <main className="flex flex-1 flex-col gap-4 p-4 lg:gap-6 lg:p-6 bg-secondary">
           {children}
         </main>
       </div>
